@@ -2524,7 +2524,7 @@ document.getElementById('drdchati-mainchat-top-panel-ios-btn').innerHTML='<input
 			}
 			if(document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').style='display:block';
-document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').innerHTML='<input type=button id=vip_winx onclick=winx_vip(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/vip.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').innerHTML='<input type=button id=vip_winx onclick=winx_vip(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/1.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
 			}
 			if(document.getElementById('drdchati-mainchat-top-panel-andriod-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-andriod-btn').style='display:block';
