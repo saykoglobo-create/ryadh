@@ -13,7 +13,7 @@ var init_loading_bk = "http://cdn.drdchati.com/avatar/default/upload/member/00c5
 var init_skin;
 var init_lang;
 var init_user;
-var init_password;
+var init_passwor = false; 
 var gd = 1;
 var ugp = "vip";
 var ugpeddt = "1797496857367"; 
