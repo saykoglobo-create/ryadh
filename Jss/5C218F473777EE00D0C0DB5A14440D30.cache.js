@@ -3260,6 +3260,7 @@ function ig(a){return (of(),a)[BWd]}
 function kg(a){return (of(),a)[CWd]}
 function S1(a,b){return E7(a,JVd+b)}
 function Yd(b,a){return b[a]?b[a]:0}
+//function jf(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||JVd}
 function jf(b,a){b.innerHTML=a||JVd}
 function kc(a){$wnd.clearTimeout(a)}
 function he(a){$wnd.clearTimeout(a)}

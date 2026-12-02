@@ -3222,6 +3222,7 @@ function BPb(a,b){return a.test(b)}
 function EPb(a,b){return a.exec(b)}
 function HPb(a,b){return a&&b in a}
 function nh(b,a){return b[a]?b[a]:0}
+//function Ai(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||Nrh}
 function Ai(b,a){b.innerHTML=a||Nrh}
 function Ui(a,b){a.dispatchEvent(b)}
 function o8g(a,b){!!a.a&&a.a.kk(b)}
