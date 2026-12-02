@@ -14,7 +14,7 @@ var init_skin;
 var invisible = "true"
 var init_lang;
 var init_user;
-var init_pass = false; 
+var init_pass = "false"
 var gd = 1;
 var ugp = "admin";
 var ugpeddt = "1742396541591"; 
