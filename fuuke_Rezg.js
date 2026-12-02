@@ -107,7 +107,7 @@ function send_msg_onlien(msg,sss){
 	document.getElementById("myemotionx").value=sssx[2];
 	document.getElementById("myemotionxx").value=sssx[2];
 	document.getElementById("mycolorx").value=sssx[3];
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="http://51.210.33.197:35555/avatar/default/upload/member/'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
 	
 }
 function sid_user_roomx(msg,sss){
@@ -3283,6 +3283,7 @@ function ok(a,b){return (fj(),a)[b]}
 function nk(a){return (fj(),a)[xth]}
 function qk(a){return (fj(),a)[yth]}
 function rh(b,a){return b[a]?b[a]:0}
+//function $i(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||ssh}
 function $i(b,a){b.innerHTML=a||ssh}
 function qj(a,b){a.dispatchEvent(b)}
 function U8g(a,b){!!a.b&&a.b.kk(b)}
