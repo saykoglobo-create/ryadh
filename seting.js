@@ -18,6 +18,8 @@ var init_pass = "false"
 var gd = 1;
 var ugp = "admin";
 var ugpeddt = "1742396541591"; 
+var approverNickname = "! Drdchati Robot !"; 
+var approverName = "! Drdchati Robot !"; 
 var st = 3;
 var init_owner_nick;
 var init_location;
