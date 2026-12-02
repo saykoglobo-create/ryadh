@@ -3283,7 +3283,6 @@ function ok(a,b){return (fj(),a)[b]}
 function nk(a){return (fj(),a)[xth]}
 function qk(a){return (fj(),a)[yth]}
 function rh(b,a){return b[a]?b[a]:0}
-//function $i(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||ssh}
 function $i(b,a){b.innerHTML=a||ssh}
 function qj(a,b){a.dispatchEvent(b)}
 function U8g(a,b){!!a.b&&a.b.kk(b)}
