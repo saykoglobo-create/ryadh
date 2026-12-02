@@ -25,7 +25,7 @@ var init_owner_nick;
 var init_location;
 var init_gender;
 var init_birth;
-var init_extensions = "screenmsg,like,fan,youtube";
+var init_extensions = "screenmsg,like,fan";
 var enable_google_analytics = true;
 var enable_video_activex;
 var enable_video_activex_url = "http://6.cn/up/fx264lu.php?v=js";
