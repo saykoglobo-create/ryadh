@@ -2,18 +2,18 @@
 {var showOnSelf;var fsDoc;function FlashMessage(sender,message){this.sender=sender;this.message=message;}
 try
 {if(window.top==window)
-{showOnSelf=false;fsDoc=window;}
+{showOnSelf=true;fsDoc=window;}
 else
 {window.top.topcmm=topcmm;showOnSelf=false;fsDoc=window.top;}}
 catch(e)
-{showOnSelf=false;fsDoc=window;}
+{showOnSelf=true;fsDoc=window;}
 var transactionId;var messages=new Array()
 function showAdvanceMsg(sender,msg)
 {var tagMsg=fsDoc.document.getElementById("topcmm_advance_msg");if(tagMsg!=null&&tagMsg!=undefined)
 {var fm=new FlashMessage(sender,msg);messages.push(fm);return;}
 showOnScreen(sender,msg);}
 function showOnScreen(sender,msg)
-{var div=fsDoc.document.createElement('div');div.style.position="fixed";div.id="topcmm_advance_msg";div.style.zIndex="1012";div.style.margin="30px auto auto";div.style.left="0px";div.style.right="0px";div.style.top="25%";div.style.height="200px";div.style.overflow="hidden";fsDoc.document.body.appendChild(div);var iframe=fsDoc.document.createElement('iframe');iframe.style.width="100%";iframe.id="topcmm-flashchat-flashscreen";iframe.name="topcmm-flashchat-flashscreen";iframe.allowTransparency="false";iframe.style.height="200px";iframe.style.position="relative";iframe.style.zIndex="101";iframe.style.border="none";iframe.style.overflow="hidden";if(showOnSelf)
+{var div=fsDoc.document.createElement('div');div.style.position="fixed";div.id="topcmm_advance_msg";div.style.zIndex="1012";div.style.margin="30px auto auto";div.style.left="0px";div.style.right="0px";div.style.top="25%";div.style.height="200px";div.style.overflow="hidden";fsDoc.document.body.appendChild(div);var iframe=fsDoc.document.createElement('iframe');iframe.style.width="100%";iframe.id="topcmm-flashchat-flashscreen";iframe.name="topcmm-flashchat-flashscreen";iframe.allowTransparency="true";iframe.style.height="200px";iframe.style.position="relative";iframe.style.zIndex="101";iframe.style.border="none";iframe.style.overflow="hidden";if(showOnSelf)
 {iframe.src="extensions/screenmsg/move-text.html?sender="+sender+"&msg="+msg;}
 else
 {iframe.src="htmlchat/extensions/screenmsg/move-text.html?sender="+sender+"&msg="+msg;}
@@ -23,7 +23,7 @@ topcmm.addLoadCallback(function()
 {topcmm.setNewLineText(replace_newline_with);topcmm.setNewLineCallback(function(){topcmm.trackEvent("FlashScreenExtension","ClickFlashScreenBtn");if("1"==topcmm.myselfIsGuest())
 {topcmm.showLoginAndRegisterPanel();return;}
 if(popConfirmId==null||(popConfirmId!=null&&$("#"+popConfirmId).length==0))
-{popConfirmId=topcmm.confirm(pop_up_tip_title,send_fly_message_tip,false,function(){goFlashscreen();topcmm.trackEvent("FlashScreenExtension","FlashScreenPopupConfirmViewClickOKBtn");},function(){topcmm.trackEvent("FlashScreenExtension","FlashScreenPopupConfirmViewClickCancelBtn");return;});}});}
+{popConfirmId=topcmm.confirm(pop_up_tip_title,send_fly_message_tip,true,function(){goFlashscreen();topcmm.trackEvent("FlashScreenExtension","FlashScreenPopupConfirmViewClickOKBtn");},function(){topcmm.trackEvent("FlashScreenExtension","FlashScreenPopupConfirmViewClickCancelBtn");return;});}});}
 var lange=window.navigator.language;var langurl="extensions/screenmsg/lang/lang-"+lange+".js";$.getScript(langurl).done(function(script,textStatus){init();}).fail(function(jqxhr,settings,exception){$.getScript("extensions/screenmsg/lang/lang-en-US.js").done(function(script,textStatus){init();});});topcmm.addListener("CustomMessage",function(msg)
 {if(msg.type==null||msg.type!='topcmm_123flashchat_flashscreen'||msg.roomid!=topcmm.getCurrentRoomId()){return;}
 if(msg.owner_uid!=topcmm.getMyUsername())
