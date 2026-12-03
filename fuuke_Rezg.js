@@ -349,7 +349,7 @@ function websocket_msg_uid(){
 
 function talkmsg_websocket(){
 	if(document.getElementById("avatar_URL1").checked===true){
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="ROOT." owner_nick="ROOT." dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="http://51.210.33.197:35555/avatar/default/upload/member/'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("websocket_text").value="";
 	}
 	
