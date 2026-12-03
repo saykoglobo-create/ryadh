@@ -2524,7 +2524,7 @@ document.getElementById('drdchati-mainchat-top-panel-ios-btn').innerHTML='<input
 			}
 			if(document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').style='display:block';
-document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').innerHTML='<input type=button id=vip_winx onclick=winx_vip(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/1.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('drdchati-mainchat-top-panel-publish-audio-btn').innerHTML='<input type=button id=vip_winx onclick=winx_vip(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/vip.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
 			}
 			if(document.getElementById('drdchati-mainchat-top-panel-andriod-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-andriod-btn').style='display:block';
@@ -2600,7 +2600,7 @@ function div_herramientas_Capture(){
 var midivx2=document.createElement('div');
 midivx2.setAttribute('id','Miauuu10X');
 midivx2.setAttribute('style','position:absolute;width:200px;height:29px;right:405px;top:85.5%;background-color:#000000;z-index:1;display:block;border-width:1px;-webkit-border-radius:7px');
-midivx2.innerHTML='<input id=escudomyvip type=button onclick=escudo_vips(); style=position:absolute;background:url(&#39;https://saykoglobo-create.github.io/ryadh/xplor/1.png&#39;)&#32;left&#32;center&#32;no-repeat;width:25px;height:25px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:5px;top:7%;border-color:#FF8000; /><input type=button onclick=armeria_x(); style=position:absolute;background:url(&#39;https://saykoglobo-create.github.io/ryadh/xplor/espada3.png&#39;)&#32;left&#32;center&#32;no-repeat;width:25px;height:25px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:35px;top:7%;border-color:#FF8000; /><input type=button id=winxZ onclick=bx(); value=B style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:70px;top:7%; /><input type=button id=winxZZ onclick=ix(); value=I style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:100px;top:7%; /><input type=button id=winxZZZ onclick=ux(); value=U style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:130px;top:7%; /><input  type=color id=colorP value=#A901DB onchange=PirataCoolor(); style=position:absolute;background:#000000;width:20px;height:20px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:170px;top:7%;border-color:#FF8000; />';
+midivx2.innerHTML='<input id=escudomyvip type=button onclick=escudo_vips(); style=position:absolute;background:url(&#39;https://saykoglobo-create.github.io/ryadh/xplor/1.png&#39;)&#32;left&#32;center&#32;no-repeat;width:25px;height:25px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:5px;top:7%;border-color:#FF8000; /><input type=button onclick=armeria_x(); style=position:absolute;background:url(&#39;https://saykoglobo-create.github.io/ryadh/xplor/espada2.png&#39;)&#32;left&#32;center&#32;no-repeat;width:25px;height:25px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:35px;top:7%;border-color:#FF8000; /><input type=button id=winxZ onclick=bx(); value=B style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:70px;top:7%; /><input type=button id=winxZZ onclick=ix(); value=I style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:100px;top:7%; /><input type=button id=winxZZZ onclick=ux(); value=U style=no-repeat;width:25px;height:25px;border-width:0px;border-width:1px;-webkit-border-radius:5px;position:absolute;left:130px;top:7%; /><input  type=color id=colorP value=#A901DB onchange=PirataCoolor(); style=position:absolute;background:#000000;width:20px;height:20px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;left:170px;top:7%;border-color:#FF8000; />';
 document.body.appendChild(midivx2);
 
 	var midiv_crack=document.createElement('div');
@@ -5151,17 +5151,12 @@ function hQb(a,b){return oQb(a.b,b)}
 function iQb(a,b){return jQb(a.b,b)}
 function kQb(a,b){return lQb(a.b,b)}
 
-
 function nYb(a,b){
 	Michs=b;ValMichs=MYb(a.b,b);
 	netmodificatorTres();
 	myowner_uid=MYb(a.b,'owner_uid');
 	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
 	mymsrid=MYb(a.b,'msrid');
-	myfontFace=MYb(a.b,'fontFace')
-	myfontSiz =MYb(a.b,'fontSize')
-	mycolor=MYb(a.b,'color')
-	myemotion=MYb(a.b,'emotion')
 	if(mode_cap==0){Trafico_ordenado()
 		}
 	if(Michs==A_Michs){
