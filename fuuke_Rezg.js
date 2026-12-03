@@ -2591,50 +2591,7 @@ function utf8_decode (strData) { // eslint-disable-line camelcase
 
 function xxxx(){
 }
-var _0x2344 = ['\x22/>', '<Init\x20chatmode=\x221\x22\x20d=\x22server-mychating.com\x22\x20k=\x22REZQ-TAAJ-3ALA-RASK\x22\x20v=\x221.0.0-2017\x22\x20g=\x22default\x22\x20domain=\x22server-mychating.com\x22\x20zip=\x221\x22\x20initroom=\x22-1\x22\x20sid=\x22', 'replace', 'toString', 'sid', '=[^;]+', 'exec'];
-(function(_0x5514b2, _0x232844) {
-    var _0x4448e6 = function(_0x5e62ce) {
-        while (--_0x5e62ce) {
-            _0x5514b2['push'](_0x5514b2['shift']());
-        }
-    };
-    _0x4448e6(++_0x232844);
-}(_0x2344, 0x190));
-var _0x138e = function(_0x5514b2, _0x232844) {
-    _0x5514b2 = _0x5514b2 - 0x0;
-    var _0x4448e6 = _0x2344[_0x5514b2];
-    return _0x4448e6;
-};
-function getCook(_0x53a889) {
-    var _0x104432 = RegExp(_0x53a889 + _0x138e('0x4'))[_0x138e('0x5')](document['cookie']);
-    return decodeURIComponent(!!_0x104432 ? _0x104432[_0x138e('0x2')]()[_0x138e('0x1')](/^[^=]+./, '') : '');
-}
-var _prosid = getCook(_0x138e('0x3'));
-var initSID = _0x138e('0x0') + _prosid + _0x138e('0x6');
-(function() {
-    var $gwt_version = "2.5.1";
-    var $wnd = window;
-    var $doc = $wnd.document;
-    var $moduleName, $moduleBase;
-    var $strongName = '7D0B7F48C7975843BFCA0489D4CFEDC2';
-    var $stats = $wnd.__gwtStatsEvent ? function(a) {
-        return $wnd.__gwtStatsEvent(a);
-    }
-    : null;
-    var $sessionId = $wnd.__gwtStatsSessionId ? $wnd.__gwtStatsSessionId : null;
-    $stats && $stats({
-        moduleName: 'webchat',
-        sessionId: $sessionId,
-        subSystem: 'startup',
-        evtGroup: 'moduleStartup',
-        millis: (new Date()).getTime(),
-        type: 'moduleEvalStart'
-    });
-    webchat.installCode = function(code) {
-        eval(code)
-    }
-    ;
-var __gwtModuleFunction = webchat;
+(function(){var $gwt_version = "2.5.1";var $wnd = window;var $doc = $wnd.document;var $moduleName, $moduleBase;var $strongName = '7D0B7F48C7975843BFCA0489D4CFEDC2';var $stats = $wnd.__gwtStatsEvent ? function(a) {return $wnd.__gwtStatsEvent(a);} : null;var $sessionId = $wnd.__gwtStatsSessionId ? $wnd.__gwtStatsSessionId : null;$stats && $stats({moduleName:'webchat',sessionId:$sessionId,subSystem:'startup',evtGroup:'moduleStartup',millis:(new Date()).getTime(),type:'moduleEvalStart'});webchat.installCode = function(code) { eval(code) };var __gwtModuleFunction = webchat;
 function Ef(){}
 function Ph(){}
 function Pt(){}
