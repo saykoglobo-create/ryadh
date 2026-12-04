@@ -125,10 +125,10 @@ function sid_user_roomx(msg,sss){
 	document.getElementById("mycolorx").value=sssx[3];
 
 }
-	if(document.getElementById('drdchati-all-userlist-menu')!==null){
-		if(document.getElementById('drdchati-all-userlist-menu').style.display!=='none'){
+	if(document.getElementById('drdchati-userlist-menu')!==null){
+		if(document.getElementById('drdchati-userlist-menu').style.display!=='none'){
 			if(camb_espa_nick==0){
-			Vip_user=document.getElementById('drdchati-all-userlist-menu-title').innerHTML;
+			Vip_user=document.getElementById('drdchati-userlist-menu-title').innerHTML;
 			Vip_user=Vip_user.replace(/&nbsp;/gi,' ');
 			camb_espa_nick=1;
 			document.getElementById('nickscapturados').value=Vip_user;
