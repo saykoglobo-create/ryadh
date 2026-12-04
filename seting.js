@@ -17,8 +17,10 @@ var init_user;
 var init_pass = "false"
 var gd = 1;
 var ugp = "vip";
-var Credits = "2000";
-var ugpeddt = "1742396541591"; 
+var Level = "vip(Due time 3395-10-28 20:07)";
+var Credits = "200";
+var ugpeddt = "1742396541591";
+
 var approverNickname = "! Drdchati Robot !"; 
 var approverName = "! Drdchati Robot !"; 
 var st = 3;
