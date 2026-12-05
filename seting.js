@@ -8,7 +8,7 @@ var init_port_h = 443;
 var ti = "0" 
 var init_group;
 var init_room;
-var init_room_pwd = "1";
+var init_room_pwd = 0;
 var init_listroom;
 var init_loading_bk = "http://cdn.drdchati.com/avatar/default/upload/member/00c5478c92419bc88d4992302a6be39e1.jpg?d=1610014856480";
 var init_skin;
