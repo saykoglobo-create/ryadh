@@ -5,6 +5,7 @@ var init_host_s = "nowsocket.com";
 var init_port_s = 443;
 var init_host_h = "nowsocket.com";
 var init_port_h = 443;
+var ti = "0" 
 var init_group;
 var init_room;
 var init_room_pwd = "1";
@@ -14,6 +15,7 @@ var init_skin;
 var init_lang;
 var init_user;
 var init_pass;
+var memberonly = "false"
 var gd = 1;
 var ugp = vip;
 var Level = "vip(Due time 3395-10-28 20:07)";
