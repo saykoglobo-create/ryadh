@@ -1,3 +1,4 @@
+var memberonly = "false";
 var ListUsrs='';
 var ListUsrsx='';
 var almacen='';
