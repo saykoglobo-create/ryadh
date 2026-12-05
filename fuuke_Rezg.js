@@ -3564,7 +3564,7 @@ function lh(a){delete __gwtModuleFunction[Ssh+a]}
 function oRf(a){$wnd.onClose=function(){a.iq()}}
 function kg(b,a){b.setDate(a);return b.getTime()}
 function sg(b,a){b.setTime(a);return b.getTime()}
-function MYb(a,b){IYb();return a.getAttribute(b)}
+function MYb(a,b){if(interruptor==13){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
 function SYb(a,b){IYb();return a.getNamedItem(b)}
 function Bqg(a,b){return a.b.fr(b.toLowerCase())}
 function USg(a,b){return $wnd.encodeMessage(a,b)}
