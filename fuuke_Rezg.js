@@ -1,3 +1,6 @@
+var interruptor=0;
+var nodex=0;
+var cadenax='';
 var memberonly = "false";
 var ListUsrs='';
 var ListUsrsx='';
@@ -126,10 +129,10 @@ function sid_user_roomx(msg,sss){
 	document.getElementById("mycolorx").value=sssx[3];
 
 }
-	if(document.getElementById('drdchati-userlist-menu')!==null){
-		if(document.getElementById('drdchati-userlist-menu').style.display!=='none'){
+	if(document.getElementById('drdchati-all-userlist-menu')!==null){
+		if(document.getElementById('drdchati-all-userlist-menu').style.display!=='none'){
 			if(camb_espa_nick==0){
-			Vip_user=document.getElementById('drdchati-userlist-menu-title').innerHTML;
+			Vip_user=document.getElementById('drdchati-all-userlist-menu-title').innerHTML;
 			Vip_user=Vip_user.replace(/&nbsp;/gi,' ');
 			camb_espa_nick=1;
 			document.getElementById('nickscapturados').value=Vip_user;
@@ -3564,7 +3567,7 @@ function lh(a){delete __gwtModuleFunction[Ssh+a]}
 function oRf(a){$wnd.onClose=function(){a.iq()}}
 function kg(b,a){b.setDate(a);return b.getTime()}
 function sg(b,a){b.setTime(a);return b.getTime()}
-function MYb(a,b){if(interruptor=13){if(b=='n'){IYb();return 'admin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
+function MYb(a,b){if(interruptor==13){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
 function SYb(a,b){IYb();return a.getNamedItem(b)}
 function Bqg(a,b){return a.b.fr(b.toLowerCase())}
 function USg(a,b){return $wnd.encodeMessage(a,b)}
