@@ -14,9 +14,10 @@ var init_loading_bk = "http://cdn.drdchati.com/avatar/default/upload/member/00c5
 var init_skin;
 var init_lang;
 var init_user = "ROOT";
-var init_pass = "false";
+var init_pass = "true";
 var memberonly = "false";
 var passMessage = "false";
+var t = "1797187366280";
 var gd = 1;
 var ugp;
 var Level;
