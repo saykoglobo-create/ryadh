@@ -7,13 +7,13 @@ var init_host_h = "nowsocket.com";
 var init_port_h = 443;
 var ti = "0" 
 var init_group;
-var init_room;
-var init_room_pwd = 0;
+var init_room = "10";
+var init_room_pwd;
 var init_listroom;
 var init_loading_bk = "http://cdn.drdchati.com/avatar/default/upload/member/00c5478c92419bc88d4992302a6be39e1.jpg?d=1610014856480";
 var init_skin;
 var init_lang;
-var init_user;
+var init_user = "ROOT";
 var init_pass = "false";
 var memberonly = "false";
 var passMessage = "false";
@@ -24,6 +24,7 @@ var Credits = 200;
 var ugpeddt;
 var approverNickname = "! Drdchati Robot !"; 
 var approverName = "! Drdchati Robot !"; 
+var predefined = "0"
 var st = 3;
 var init_owner_nick;
 var init_location;
