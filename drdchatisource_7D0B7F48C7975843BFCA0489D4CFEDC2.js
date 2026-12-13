@@ -1,5 +1,8 @@
 
 '--------------------------------------------------------------------------------------------';
+var interruptor=0;
+var nodex=0;
+var mypass = "false";
 var fae33;
 var secuenciaMSQid = 0;
 var datos;
@@ -5151,13 +5154,13 @@ function hQb(a,b){return oQb(a.b,b)}
 function iQb(a,b){return jQb(a.b,b)}
 function kQb(a,b){return lQb(a.b,b)}
 
-
 function nYb(a,b){
 	Michs=b;ValMichs=MYb(a.b,b);
 	netmodificatorTres();
 	myowner_uid=MYb(a.b,'owner_uid');
 	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
 	mymsrid=MYb(a.b,'msrid');
+	mypass=MYb(a.b,'pass');
 	myfontFace=MYb(a.b,'fontFace')
 	myfontSiz =MYb(a.b,'fontSize')
 	mycolor=MYb(a.b,'color')
@@ -5168,7 +5171,8 @@ function nYb(a,b){
 		return modcambio_tres
 		}else{
 			return MYb(a.b,b)}}
-
+       }
+ if(interruptor==0){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
 function OXb(a){return IYb(),bZb(a)}
 function jQb(a,b){return b.match(a)}
 function PYb(a){IYb();return a.data}
