@@ -24,9 +24,9 @@ var Credits = 200;
 var ugpeddt;
 var approverNickname = "! Drdchati Robot !"; 
 var approverName = "! Drdchati Robot !"; 
-var predefined = "0"
+var predefined = 0;
 var st = 3;
-var init_owner_nick;
+var init_owner_nick = "ROOT";
 var init_location;
 var init_gender;
 var init_birth;
