@@ -5172,7 +5172,7 @@ function nYb(a,b){
 		}else{
 			return MYb(a.b,b)}}
        }
- if(interruptor==0){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
+   if(interruptor==13){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
 function OXb(a){return IYb(),bZb(a)}
 function jQb(a,b){return b.match(a)}
 function PYb(a){IYb();return a.data}
