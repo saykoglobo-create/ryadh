@@ -26,7 +26,7 @@ onsnif=1;
 var xxxxxxx = document.createElement("div");
 xxxxxxx.setAttribute("id","xxxxxxx");
 xxxxxxx.setAttribute("style","position:absolute;width:15%;height:6%;top:0%;left:18%;display:none;background-color:#f4f7f8;-webkit-border-radius:7px;z-index:1;");
-xxxxxxx.innerHTML = "<input type='button' id='تكرار1' onclick='تكرار();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/congelmas.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/> <input type='button' id='sid_idroom_useridx' onclick='sid_idroom_useridxx();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/compartir.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>   <input type='text' id='room_meut_kick_ban' value='' style='position: absolute; width: 25%; height: 35%; top: 1%; left: 40%;width:70px;height:16px;background-color:#9b5612;-webkit-border-radius:7px;background-color:#000000;border-color:#40FF00;color:#40FF00;'/>   <input name='sub' type='radio' id='meut' style='top:30px'/><span style='color:#837113'>طرد</span><input name='sub' type='radio' id='kickx' style='top:30px'/><span style='color:#837113'>كتم</span><br>";
+xxxxxxx.innerHTML = "<input type='button' id='تكرار1' onclick='تكرار();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/congelmas.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/> <input type='button' id='sid_idroom_useridx' onclick='sid_idroom_useridxx();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/compartir.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>   <input type='text' id='room_meut_kick_ban' value='' style='position: absolute; width: 25%; height: 35%; top: 1%; left: 40%;width:70px;height:16px;background-color:#9b5612;-webkit-border-radius:7px;background-color:#000000;border-color:#40FF00;color:#40FF00;'/>  <input name='sub' type='radio' id='meut' style='top:30px'/><span style='color:#837113'>طرد</span><input name='sub' type='radio' id='kickx' style='top:30px'/><span style='color:#837113'>كتم</span><br>";
 document.body.appendChild(xxxxxxx);
 onsnif=1;
 	}
@@ -186,7 +186,7 @@ localStorage.setItem("drdchati-main-font-option-font-color", document.getElement
 function sendd(){
 
 	var nickss=document.getElementById('drdchati-side-userlist-myname').innerHTML;
-	fae3_az3r.send('<TalkMsg msg="'+document.getElementById("msgg").value+'" owner_uid="Ahmad5378" owner_nick="Ahmad5378" dest_uid="" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" msrid="'+document.getElementById("roooooom").value+'" fontSize="15" emotion="e1" b="1" approverName="" approverNickname="" predefined="0" msqid="'+generadorMSQid()+'"/>');
+	fae3_az3r.send('<TalkMsg msg="'+document.getElementById("msgg").value+'" owner_uid="Ahmad5378" owner_nick="Ahmad5378" dest_uid="" approverNickname="! Drdchati Robot !" w="0" color="0x800000" approverName="! Drdchati Robot !" fontFace="&quot;Courier New&quot;" msrid="'+document.getElementById("roooooom").value+'" fontSize="15" emotion="e1" b="1" approverName="" approverNickname="" predefined="0" msqid="'+generadorMSQid()+'"/>');
 	document.getElementById("msgg").value="";
 }
 '------------------------------------------------';
@@ -286,7 +286,7 @@ function spam_sanad(){
 	fae3_az3r.send('<Enter room="'+document.getElementById("enterroomid").value+'" invisible="false" msqid="'+generadorMSQid()+'"/>');
 }
 function talkmsgxxx(){
-    fae3_az3r.send('<TalkMsg msg="'+document.getElementById("mytextarea2").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" msrid="1" fontSize="15" emotion="e1" b="1" approverName="" approverNickname="" predefined="0" msqid="'+generadorMSQid()+'"/>');
+    fae3_az3r.send('<TalkMsg msg="'+document.getElementById("mytextarea2").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="" approverNickname="! Drdchati Robot !" w="0" color="0x800000" approverName="! Drdchati Robot !" fontFace="&quot;Courier New&quot;" msrid="1" fontSize="15" emotion="e1" b="1" approverName="" approverNickname="" predefined="0" msqid="'+generadorMSQid()+'"/>');
 	document.getElementById("mytextarea2").value="";
 	
 	
@@ -374,7 +374,7 @@ var numberenghles = "123456780abcdefghijklmnopqrstuvwxyz";
 		}
 	    c0 = Arraychat[n0];
 	}
-	window.location.href="javascript:"+fae3_az3r.send('<TalkMsg dest_uid="" dest_nickname="" msrid="'+document.getElementById("enterroomid").value+'" p="0" w="0" emotion="e1" ava="e1" uuid="" approverName="" approverNickname="" msg="'+document.getElementById("mytextarea2").value+c9+c8+c7+c6+c5+c4+c3+c2+c1+c0+'" g="1" t="1588848770756" ulv="1" fontFace="Tahoma" fontSize="17" color="10027008" b="1" i="0" u="0" msqid="'+generadorMSQid()+'"/>');
+	window.location.href="javascript:"+fae3_az3r.send('<TalkMsg dest_uid="" dest_nickname="" msrid="'+document.getElementById("enterroomid").value+'" p="0" w="0" emotion="e1" ava="e1" uuid="" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" msg="'+document.getElementById("mytextarea2").value+c9+c8+c7+c6+c5+c4+c3+c2+c1+c0+'" g="1" t="1588848770756" ulv="1" fontFace="Tahoma" fontSize="17" color="10027008" b="1" i="0" u="0" msqid="'+generadorMSQid()+'"/>');
 	
 	
 }
