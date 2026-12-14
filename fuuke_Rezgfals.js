@@ -1,5 +1,5 @@
-var interruptor=0;
-var nodex=0;
+var interruptor = 0;
+var nodex = 0;
 var cadenax='';
 var memberonly = "false";
 var ListUsrs='';
