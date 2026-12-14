@@ -83,7 +83,7 @@ var nodoName = '';
 	mymsg = mymsg.replace('drdchati-all-chat-panel-single-box drdchati-all-chat-panel-single-box-yellow-color"','drdchati-all-chat-panel-single-box drdchati-all-chat-panel-single-box-yellow-color" fontFacex="'+myfontFace+'" fontSizex="'+myfontSize+'" colorx="'+mycolor+'" emotionx="'+myemotion+'" msgg="'+mymsgx+'" title="'+mysid+'" lang="'+mymsrid+'"  onclick="lasid=this.title;laroom=this.lang;myfontFace=this.fontFacex;myfontSize=this.fontSizex;lasid=this.title;mycolor=this.colorx;myemotion=this.emotionx;myuser=this.getElementsByClassName(&#39;drdchati-all-chat-panel-single-box-speaker-text-color drdchati-all-message-float-left&#39;)[0].outerText;"');
 	
 //if(mymsg.indexOf('1234ldfae3')===-1){
-      mymsg = mymsg.replace('<span id="drdchati-all-chat-panel-single-box-background-theme"','<input type="button" id="1234ldfae3" value="sid_user_room" title="'+myowner+'|'+mymsrid+'|'+mysid+'|'+mymsgx+'" lang="'+myfontFace+'|'+myfontSize+'|'+myemotion+'|'+mycolor+'" onclick="sid_user_roomx(this.title,this.lang)" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<input type="button" id="aaaaaaa" value="send_msg_onlien" title="'+myowner+'|'+mymsrid+'|'+mysid+'|'+mymsgx+'" lang="'+myfontFace+'|'+myfontSize+'|'+myemotion+'|'+mycolor+'" onclick="send_msg_onlien(this.title,this.lang)" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<input type="button" id="ban" value="ban user" onclick="ban_user_sid()" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<br><span id="drdchati-all-chat-panel-single-box-background-theme"'); 
+      mymsg = mymsg.replace('<span id="drdchati-all-chat-panel-single-box-background-theme"','<input type="button" id="1234ldfae3" value="sid_user_room" title="'+myowner+'|'+mymsrid+'|'myapproverNickname'|'+mysid+'|'+mymsgx+'" lang="'+myfontFace+'|'+myfontSize+'|'+myemotion+'|'+mycolor+'|'+myapproverName+'" onclick="sid_user_roomx(this.title,this.lang)" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<input type="button" id="aaaaaaa" value="send_msg_onlien" title="'+myowner+'|'+mymsrid+'|'+mysid+'|'+mymsgx+'" lang="'+myfontFace+'|'+myfontSize+'|'+myemotion+'|'+mycolor+'" onclick="send_msg_onlien(this.title,this.lang)" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<input type="button" id="ban" value="ban user" onclick="ban_user_sid()" style="position:relative;top:-5px;z-index:9999"/>&nbsp;&nbsp;<br><span id="drdchati-all-chat-panel-single-box-background-theme"'); 
 	  
 //}
 //}
@@ -156,10 +156,10 @@ function sid_user_roomx(msg,sss){
 	document.getElementById("mycolorx").value=sssx[3];
 
 }
-	if(document.getElementById('drdchati-all-userlist-menu')!==null){
-		if(document.getElementById('drdchati-all-userlist-menu').style.display!=='none'){
+	if(document.getElementById('drdchati-userlist-menu')!==null){
+		if(document.getElementById('drdchati-userlist-menu').style.display!=='none'){
 			if(camb_espa_nick==0){
-			Vip_user=document.getElementById('drdchati-all-userlist-menu-title').innerHTML;
+			Vip_user=document.getElementById('drdchati-userlist-menu-title').innerHTML;
 			Vip_user=Vip_user.replace(/&nbsp;/gi,' ');
 			camb_espa_nick=1;
 			document.getElementById('nickscapturados').value=Vip_user;
