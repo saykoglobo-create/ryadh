@@ -1,7 +1,9 @@
 var interruptor = 0;
 var nodex = 0;
 var cadenax='';
-var memberonly = "false";
+var myapproverNickname = "! Drdchati Robot !";
+var myapproverName = "! Drdchati Robot !";
+var mymemberonly = "false";
 var ListUsrs='';
 var ListUsrsx='';
 var almacen='';
@@ -115,11 +117,11 @@ fae3x.onmessage = function(e) {
      fae3x.send('<RQUGP msqid="'+MYMSQID()+'"/>');
 	}
     if (datos.indexOf('<RQUGP ') !== -1) {
-			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
-			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
-			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
-			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
-			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+			fae3x.send('<TalkMsg msg="jajajajajajajaj" owner_uid="" owner_nick="" dest_uid="احمد1995" w="0" color="0x000000" fontFace="&quot;Courier New&quot;" fontSize="16" emotion="e1" b="1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	}
 }	
 }
@@ -136,7 +138,7 @@ function send_msg_onlien(msg,sss){
 	document.getElementById("myemotionx").value=sssx[2];
 	document.getElementById("myemotionxx").value=sssx[2];
 	document.getElementById("mycolorx").value=sssx[3];
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="http://51.210.33.197:35555/avatar/default/upload/member/'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="http://51.210.33.197:35555/avatar/default/upload/member/'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	
 }
 function sid_user_roomx(msg,sss){
@@ -367,25 +369,25 @@ function rut_user(){
 }
 function websocket_msg_uid(){
 	if(document.getElementById("uid_uid").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="'+document.getElementById("user_uid").value+'" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="'+document.getElementById("user_uid").value+'" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("mytextarea7").value="";
 	}
 	if(document.getElementById("uid_3am").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" msrid="'+document.getElementById("room_uidx").value+'" dest_uid="'+document.getElementById("user_uid").value+'" w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" msrid="'+document.getElementById("room_uidx").value+'" dest_uid="'+document.getElementById("user_uid").value+'" w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("mytextarea7").value="";
 	}
 }
 
 function talkmsg_websocket(){
 	if(document.getElementById("avatar_URL1").checked===true){
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("websocket_text").value="";
 	}
 	
 	
 	
 	if(document.getElementById("avatar_URL2").checked===true){
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("websocket_text").value="";
 	}
 	
@@ -3292,6 +3294,8 @@ function nYb(a,b){
 	myfontSize = MYb(a.b,'fontSize')
 	mycolor = MYb(a.b,'color')
 	myemotion = MYb(a.b,'emotion')
+	myapproverNickname = MYb(a.b,'approverNickname')
+	myapproverName = MYb(a.b,'approverName')
 	return MYb(a.b,b)}
 function OXb(a){return IYb(),bZb(a)}
 function jQb(a,b){return b.match(a)}
