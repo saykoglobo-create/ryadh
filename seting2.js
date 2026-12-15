@@ -47,7 +47,7 @@ var memberonly = "false";
 var passMessage = "false";
 var w = 0;
 var t;
-var gd =;
+var gd = 1;
 var ugp = "premium";
 var Level;
 var Credits = 100;
