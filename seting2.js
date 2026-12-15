@@ -48,7 +48,7 @@ var passMessage = "false";
 var w = 0;
 var t;
 var gd = 1;
-var ugp = "premium";
+var ugp = "admin";
 var Level;
 var Credits = 100;
 var ugpeddt = "2444837682798";
