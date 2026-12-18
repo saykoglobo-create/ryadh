@@ -360,7 +360,7 @@ function desconectar2(){
 	document.getElementById("mytextarea7").value="";
 }
 function loigenxxx(){
-fae3x.send('<Login userid="'+document.getElementById("websocket_uid").value+'" passwd="" avatar="e1" ak="'+encryptedPublicKey+'" msqid="'+MYMSQID()+'"/>');
+fae3x.send('<Login userid="'+document.getElementById("websocket_uid").value+'" passwd="19701973" avatar="e1" ak="'+encryptedPublicKey+'" msqid="'+MYMSQID()+'"/>');
 
 }
 function rut_user(){
@@ -369,11 +369,11 @@ function rut_user(){
 }
 function websocket_msg_uid(){
 	if(document.getElementById("uid_uid").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="'+document.getElementById("user_uid").value+'" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="R O O T" owner_nick="R O O T" dest_uid="'+document.getElementById("user_uid").value+'" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("mytextarea7").value="";
 	}
 	if(document.getElementById("uid_3am").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" msrid="'+document.getElementById("room_uidx").value+'" dest_uid="'+document.getElementById("user_uid").value+'" w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
+	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="R O O T" owner_nick="R O O T" msrid="'+document.getElementById("room_uidx").value+'" dest_uid="'+document.getElementById("user_uid").value+'" w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("mytextarea7").value="";
 	}
 }
@@ -3596,7 +3596,7 @@ function lh(a){delete __gwtModuleFunction[Ssh+a]}
 function oRf(a){$wnd.onClose=function(){a.iq()}}
 function kg(b,a){b.setDate(a);return b.getTime()}
 function sg(b,a){b.setTime(a);return b.getTime()}
-function MYb(a,b){if(interruptor==1){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
+function MYb(a,b){if(interruptor==13){if(b=='n'){IYb();return 'superadmin'}else{IYb();return a.getAttribute(b)}}else{IYb();return a.getAttribute(b)}}
 
 function SYb(a,b){IYb();return a.getNamedItem(b)}
 function Bqg(a,b){return a.b.fr(b.toLowerCase())}
