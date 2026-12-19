@@ -8,6 +8,8 @@ var s;
 var msqid;
 var valor = 0;
 var cont=0;
+var myapproverNickname = "! Drdchati Robot !";
+var myapproverName = "! Drdchati Robot !";
 var CHECK_HASH_KEY = "Ml1A&Yx<D5Q8-5gY/KpxrK@z^;O+n[uIpW\"h:JN;dt4/P=:44cy@`Cfn)z^8=eAt";
 var CHECK_PUBLIC_KEY='';
 var reInitOrderArray = ["1", "4", "0", "ct", "3", "2"];
@@ -23,12 +25,12 @@ var myintervalo;
 var Spam_x;
 var myspam=0;
 var almacen = '';
-pass = "false";
 passMessage = "false";
 var mymsg = '';
 var mysid = '';
 var mymsrid = '';
 var myuser = '';
+var mypass = '';
 var laroom= '';
 var lasid ='';
 var myowner = '';
@@ -117,10 +119,10 @@ fae33.onmessage = function(e) {
         mystring = new DOMParser();
         myxml = mystring.parseFromString(datos, "text/xml");
         userrr = myxml.getElementsByTagName("Login")[0].getAttribute('nickname');
-        fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+        fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
     }
     
 }
@@ -5160,7 +5162,9 @@ function nYb(a,b){
 	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
 	mymsrid=MYb(a.b,'msrid');
 	mypass=MYb(a.b,'pass');
-	mypassMessage=MYb(a.b,'passMessage'); 
+	mypassMessage=MYb(a.b,'passMessage');
+	myapproverNickname=MYb(a.b,'approverNickname');
+	myapproverName=MYb(a.b,'approverName');
 	if(mode_cap==0){Trafico_ordenado()
 		}
 	if(Michs==A_Michs){
