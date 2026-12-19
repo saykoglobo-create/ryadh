@@ -1,11 +1,21 @@
-
-'--------------------------------------------------------------------------------------------';
+var ListUsrs='';
+var ListUsrsx='';
+var almacen='';
+var iem='';
+var Xnick='';
+var ListRooms='';
+var RUIX='';
+var fae3x;
 var fae33;
+var fae3_az3rxx
 var secuenciaMSQid = 0;
 var datos;
+var datosx;
 var nume = 0;
 var s;
 var msqid;
+var approverNickname='';
+var approverName='';
 var valor = 0;
 var cont=0;
 var CHECK_HASH_KEY = "Ml1A&Yx<D5Q8-5gY/KpxrK@z^;O+n[uIpW\"h:JN;dt4/P=:44cy@`Cfn)z^8=eAt";
@@ -31,6 +41,11 @@ var laroom= '';
 var lasid ='';
 var myowner = '';
 var mymsgx = '';
+var myfontFace = '';
+var myfontSize = '';
+var mycolor = '';
+var myemotion = '';
+var nodoName='';
 '---------------------------------------------';
 function my_HTML(){
 	almacen+=mymsg + '\n' + '\n';
