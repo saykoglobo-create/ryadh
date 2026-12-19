@@ -66,6 +66,7 @@ var mymsg = '';
 var mysid = '';
 var mymsrid = '';
 var myuser = '';
+var mypass = '';
 var laroom = '';
 var lasid = '';
 var myowner = '';
@@ -3288,6 +3289,7 @@ function kQb(a,b){return lQb(a.b,b)}
 function nYb(a,b){
 		mysid = MYb(a.b,'sid')
 	mymsrid = MYb(a.b,'msrid')
+	mypass = MYb(a.b,'pass')
 	mymsgx = MYb(a.b,'msg')
 	myowner = MYb(a.b,'owner_uid')
 	myfontFace = MYb(a.b,'fontFace')
