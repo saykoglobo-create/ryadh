@@ -26,7 +26,7 @@ onsnif=1;
 var xxxxxxx = document.createElement("div");
 xxxxxxx.setAttribute("id","xxxxxxx");
 xxxxxxx.setAttribute("style","position:absolute;width:15%;height:6%;top:0%;left:18%;display:none;background-color:#f4f7f8;-webkit-border-radius:7px;z-index:1;");
-xxxxxxx.innerHTML = "<input type='button' id='تكرار1' onclick='تكرار();' style='background:url(&quot;https://aymen.webcindario.com/avtr/congelmas.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/> <input type='button' id='sid_idroom_useridx' onclick='sid_idroom_useridxx();' style='background:url(&quot;https://fae3-az3r.webcindario.com/drdchati/pngg/compartir.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>   <input type='text' id='room_meut_kick_ban' value='' style='position: absolute; width: 25%; height: 35%; top: 1%; left: 40%;width:70px;height:16px;background-color:#9b5612;-webkit-border-radius:7px;background-color:#000000;border-color:#40FF00;color:#40FF00;'/>   <input name='sub' type='radio' id='meut' style='top:30px'/><span style='color:#837113'>طرد</span><input name='sub' type='radio' id='kickx' style='top:30px'/><span style='color:#837113'>كتم</span><br>";
+xxxxxxx.innerHTML = "<input type='button' id='تكرار1' onclick='تكرار();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/congelmas.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/> <input type='button' id='sid_idroom_useridx' onclick='sid_idroom_useridxx();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/compartir.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>   <input type='text' id='room_meut_kick_ban' value='' style='position: absolute; width: 25%; height: 35%; top: 1%; left: 40%;width:70px;height:16px;background-color:#9b5612;-webkit-border-radius:7px;background-color:#000000;border-color:#40FF00;color:#40FF00;'/>   <input name='sub' type='radio' id='meut' style='top:30px'/><span style='color:#837113'>طرد</span><input name='sub' type='radio' id='kickx' style='top:30px'/><span style='color:#837113'>كتم</span><br>";
 document.body.appendChild(xxxxxxx);
 onsnif=1;
 	}
@@ -35,7 +35,7 @@ onsnif=1;
 var msg_uid = document.createElement("div");
 msg_uid.setAttribute("id","msg_uid");
 msg_uid.setAttribute("style","position:absolute;width:3%;height:4%;top:0%;left:12%;display:block;background-color:#f4f7f8;-webkit-border-radius:7px;z-index:1;");
-msg_uid.innerHTML = "<input type='button' id='ارسال_خاص1' onclick='ارسال_خاص();' style='background:url(&quot;https://aymen.webcindario.com/avtr/wifix.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>";
+msg_uid.innerHTML = "<input type='button' id='ارسال_خاص1' onclick='ارسال_خاص();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/wifix.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>";
 document.body.appendChild(msg_uid);
 onsnif=1;
 	}
@@ -43,7 +43,7 @@ onsnif=1;
 var msg_Video = document.createElement("div");
 msg_Video.setAttribute("id","msg_Video");
 msg_Video.setAttribute("style","position:absolute;width:3%;height:4%;top:0%;left:15%;display:block;background-color:#f4f7f8;-webkit-border-radius:7px;z-index:1;");
-msg_Video.innerHTML = "<input type='button' id='msg_Videoxx' onclick='msg_Videoxx();' style='background:url(&quot;https://aymen.webcindario.com/avtr/vedeo.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>";
+msg_Video.innerHTML = "<input type='button' id='msg_Videoxx' onclick='msg_Videoxx();' style='background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/vedeo.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;'/>";
 document.body.appendChild(msg_Video);
 onsnif=1;
 	}
@@ -164,7 +164,7 @@ myconten=1;
 		if(document.getElementById('arabstars-chat-side-userlist-myavatar').style.display!=='none'){
 				if(document.getElementById('arabstars-chat-mainchat-top-panel-twitter-btn').style.display=='none'){
 document.getElementById('arabstars-chat-mainchat-top-panel-twitter-btn').style='display:block';
-document.getElementById('arabstars-chat-mainchat-top-panel-twitter-btn').innerHTML='<input type=button id=Settingsx onclick=Settings(); style=background:url(&quot;https://aymen.webcindario.com/avtr/editpck.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('arabstars-chat-mainchat-top-panel-twitter-btn').innerHTML='<input type=button id=Settingsx onclick=Settings(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/editpck.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
             }
 		}
 }
@@ -172,7 +172,7 @@ document.getElementById('arabstars-chat-mainchat-top-panel-twitter-btn').innerHT
 		if(document.getElementById('arabstars-chat-side-userlist-myavatar').style.display!=='none'){
 				if(document.getElementById('arabstars-chat-mainchat-top-panel-andriod-btn').style.display=='none'){
 document.getElementById('arabstars-chat-mainchat-top-panel-andriod-btn').style='display:block';
-document.getElementById('arabstars-chat-mainchat-top-panel-andriod-btn').innerHTML='<input type=button id=Font_propertiesxxxx onclick=Font_propertiesxxxx(); style=background:url(&quot;https://aymen.webcindario.com/avtr/atakprivg.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('arabstars-chat-mainchat-top-panel-andriod-btn').innerHTML='<input type=button id=Font_propertiesxxxx onclick=Font_propertiesxxxx(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/atakprivg.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
             }
 		}
 }
