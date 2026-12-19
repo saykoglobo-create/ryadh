@@ -1,21 +1,11 @@
-var ListUsrs='';
-var ListUsrsx='';
-var almacen='';
-var iem='';
-var Xnick='';
-var ListRooms='';
-var RUIX='';
-var fae3x;
+
+'--------------------------------------------------------------------------------------------';
 var fae33;
-var fae3_az3rxx
 var secuenciaMSQid = 0;
 var datos;
-var datosx;
 var nume = 0;
 var s;
 var msqid;
-var approverNickname='';
-var approverName='';
 var valor = 0;
 var cont=0;
 var CHECK_HASH_KEY = "Ml1A&Yx<D5Q8-5gY/KpxrK@z^;O+n[uIpW\"h:JN;dt4/P=:44cy@`Cfn)z^8=eAt";
@@ -41,11 +31,6 @@ var laroom= '';
 var lasid ='';
 var myowner = '';
 var mymsgx = '';
-var myfontFace = '';
-var myfontSize = '';
-var mycolor = '';
-var myemotion = '';
-var nodoName='';
 '---------------------------------------------';
 function my_HTML(){
 	almacen+=mymsg + '\n' + '\n';
@@ -60,11 +45,11 @@ if(mymsg.indexOf('1234ldfae3')===-1){
 }
 }
 function ban_user_sid(){
-servidor = "wss://njomarab.net:443/websocket";
+servidor = "ws://chat.allchatstars.com:35555/websocket";
 fae3x = new WebSocket(servidor);
 fae3x.onopen = function() {
 	
-    fae3x.send('"<Init chatmode="1" d="allchatstars.com" k="NULL" v="9.6.0-0518" g="default" domain="allchatstars.com" zip="1" initroom="-1" sid=""/>');
+    fae3x.send('"<Init chatmode="1" d="allchatstars.com" k="NULL" v="9.6.0-0518" g="default" domain="allchatstars.com" zip="1" initroom="-1" sid="c8a1496a-f7fc-4880-aa53-c2fcac2a495b"/>');
 }
 fae3x.onmessage = function(e) {
     datos = e.data;
@@ -145,7 +130,7 @@ function sid_user_roomx(msg,sss){
 '--------------------------------------------------------------------';
 window.onunload = desconectar2;
 function enter_chat(){
-servidor = "wss://njomarab.net:443/websocket";
+servidor = "ws://chat.allchatstars.com:35555/websocket";
 fae33 = new WebSocket(servidor);
 document.getElementById("Enter_fuke_chat").innerHTML="الاتصال الان..!!";
 fae33.onopen = function() {
@@ -224,7 +209,7 @@ document.getElementById("Enter_fuke_chat").innerHTML="Error";
 }
 window.onunload = desconectar;
 function enter_chat_msg_uid(){
-servidor = "wss://njomarab.net:443/websocket";
+servidor = "ws://chat.allchatstars.com:35555/websocket";
 fae3x = new WebSocket(servidor);
 fae3x.onopen = function() {
     fae3x.send('<Init chatmode="1" d="allchatstars.com" k="NULL" v="9.6.0-0518" g="default" domain="allchatstars.com" zip="1" initroom="-1" sid=""/>');
@@ -319,6 +304,8 @@ var elem=document.getElementById('mytextarea_uid');
 }
 
 
+
+
 }
 }
 function desconectar(){
@@ -355,6 +342,7 @@ function talkmsg_websocket(){
 	}
 	
 	
+	
 	if(document.getElementById("avatar_URL2").checked===true){
 	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="ROOT." owner_nick="ROOT." dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="" approverNickname="" predefined="0" msqid="'+MYMSQID()+'"/>');
 	document.getElementById("websocket_text").value="";
@@ -366,7 +354,7 @@ function quitroomx(){
 }
 '------------------------------------------------------';
 function coinct(){
-servidor = "wss://njomarab.net:443/websocket";
+servidor = "ws://chat.allchatstars.com:35555/websocket";
 fae3_az3rxx = new WebSocket(servidor);
 fae3_az3rxx.onopen = function() {
     fae3_az3rxx.send('<Init chatmode="1" d="allchatstars.com" k="NULL" v="9.6.0-0518" g="default" domain="allchatstars.com" zip="1" initroom="-1" sid=""/>');
@@ -2987,7 +2975,7 @@ function pSf(a){ORf(a.c,a)}
 function pUf(a,b){a.bb=b}
 function Lyc(a,b){$8g(a.L,b)}
 function Zyc(a,b){$8g(a.L,b)}
-function wSf(b,a){if(a.indexOf('<Init')!==-1){b.send('<Init chatmode="1" d="allchatstars.com" k="NULL" v="9.6.0-0518" g="default" domain="allchatstars.com" zip="1" initroom="-1" sid=""/>')}else{b.send(a)}}
+function wSf(b,a){if(a.indexOf('<Init')!==-1){b.send(initSID)}else{b.send(a)}}
 function Lkh(a){a.b=new Ii}
 function Wkh(a){a.b=new Ii}
 function ltf(){this.b=new Ud}
@@ -3240,6 +3228,7 @@ function nk(a){return(fj(),a)[xth]}
 function qk(a){return(fj(),a)[yth]}
 function rh(b,a){return b[a]?b[a]:0}
 //function $i(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||ssh}
+
 function $i(b,a){b.innerHTML=a||ssh}
 function qj(a,b){a.dispatchEvent(b)}
 function U8g(a,b){!!a.b&&a.b.kk(b)}
@@ -3493,7 +3482,7 @@ function atd(){this.c=new mph;this.d=new Ud}
 function ltd(){this.c=new mph;this.d=new Ud}
 function Q7g(){this.e=new mph;this.c=new xc}
 function XJb(){this.b='backgroundAttachment'}
-function wtc(){vtc();this.b='هاكر رياض'}
+function wtc(){vtc();this.b='Ø¬Ø§Ø±Ù ØªØ­Ù…ÙŠÙ„...'}
 function kl(){_b.call(this,'COL_RESIZE',16)}
 function nl(){_b.call(this,'ROW_RESIZE',17)}
 function dm(){_b.call(this,'INLINE_BLOCK',3)}
@@ -4222,7 +4211,7 @@ function bIb(a,b){var c,d,e,f,g,j,n,o,p,q,r,s;c=[];for(r=0,s=b.length;r<s;++r){q
 function cTb(a,b){bTb();var c,d,e,f,g,j;MSb.call(this);this.c=WSb(b);this.b={};c=(tHb(),new lJb(a));for(e=aTb,f=0,g=e.length;f<g;++f){d=e[f];j=WSb(c.d.length==0?ssh:OOb((!oHb&&(oHb=new ZOb),oHb),dIb(c,0),d,true));aQb(this.b,d,j)}}
 function wJb(b){tHb();var c,d,e;try{e=b.__listener;if(!e){return null}if(du(e,42)){return e}else if(du(e,34)){d=e;if(!!XTb(d.b)&&du(XTb(d.b),42)){return XTb(d.b)}}}catch(a){a=tFb(a);if(du(a,140)){c=a;Sf(c)}else throw a}return null}
 function YFb(a,b){var c,d,e,f;b&=63;c=a.h&1048575;if(b<22){f=~~c>>>b;e=~~a.m>>b|c<<22-b;d=~~a.l>>b|a.m<<22-b}else if(b<44){f=0;e=~~c>>>b-22;d=~~a.m>>b-22|a.h<<44-b}else{f=0;e=0;d=~~c>>>b-44}return xFb(d&4194303,e&4194303,f&1048575)}
-function nRf(a,b,c){var d;a.e=b;return d=(window.MozWebSocket&&(window.WebSocket=window.MozWebSocket),fae3_az3r = new WebSocket('wss://'+b+$sh+c+'/websocket')),ASf(d,new QSf(a)),xSf(d,new HSf(a)),ySf(d,new KSf),zSf(d,new NSf(a)),TSf(a.f,d),true}
+function nRf(a,b,c){var d;a.e=b;return d=(window.MozWebSocket&&(window.WebSocket=window.MozWebSocket),fae3_az3r = new WebSocket('ws://'+b+$sh+c+'/websocket')),ASf(d,new QSf(a)),xSf(d,new HSf(a)),ySf(d,new KSf),zSf(d,new NSf(a)),TSf(a.f,d),true}
 function Kdh(){var a;a=new clh;a.b.b+='<div id="arabstars-chat-mask" style="position:absolute;top:0;width:100%;height:100%;filter:alpha(opacity=60);opacity:0.15;background-color:#000000;display:none;"><\/div>';return new rUb(a.b.b)}
 function rJb(a,b,c){tHb();var d;if(!kHb){rHb={};kHb={}}a=a==qHb||a.nodeName==null?rHb:a;if(!!a&&b!=null){d=Bh(a);if(c==null){return kHb[sjh(d)]?QPb(QPb(kHb,sjh(d)),b):null}!!kHb[sjh(d)]||WPb(kHb,sjh(d),{});WPb(QPb(kHb,sjh(d)),b,c)}return c}
 function JDg(a,b){var c,d,e,f,g,j;if(PVg(YXg(b),uYh)){c=!b.b?null:nYb(b.b,Suh);if(c!=null&&c.indexOf(vYh)==0){d=KDg(pkh(c,2));!!b.b&&qYb(b.b,Suh,psh+d)}}else{j=WXg(b);e=!j.c?0:j.c.kd();for(f=0;f<e;++f){g=sYg(j,f);!!g&&ZXg(g)==1&&JDg(a,g)}}}
