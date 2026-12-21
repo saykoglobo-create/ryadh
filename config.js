@@ -1,1 +1,1 @@
-var hostName=window.location.hostname;var flashscreen="http://full.server-mychating.com/full/flashscreen/flashscreen.php";
+var hostName=window.location.hostname;var flashscreen="http://chat.drdchatisite.com:28080/123flashchat_plugins/servlet/ScreenMsg";
