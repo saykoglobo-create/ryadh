@@ -127,20 +127,40 @@ fae3x.onmessage = function(e) {
 }	
 }
 function send_msg_onlien(msg,sss){
-	var msgx = msg.split("|");
-	var sssx = sss.split("|");
-	document.getElementById("log").value=msgx[0];
-	document.getElementById("roomx").value=msgx[1];
-	document.getElementById("sidxx").value=msgx[2];
-	document.getElementById("websocket_text").value=msgx[3];
-	document.getElementById("mymsgg").value=msgx[3];
-	document.getElementById("myfontFacex").value=sssx[0];
-	document.getElementById("myfontSizex").value=sssx[1];
-	document.getElementById("myemotionx").value=sssx[2];
-	document.getElementById("myemotionxx").value=sssx[2];
-	document.getElementById("mycolorx").value=sssx[3];
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="http://51.210.33.197:35555/avatar/default/upload/member/'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
-	
+  if (!fae33 || fae33.readyState !== 1) {
+    alert("\u063a\u064a\u0631 \u0645\u062a\u0635\u0644 \u0628\u0627\u0644\u063a\u0631\u0641\u0629");
+    return;
+  }
+  var msgx = msg.split("|");
+  var sssx = sss.split("|");
+  document.getElementById("log").value=msgx[0];
+  document.getElementById("roomx").value=msgx[1];
+  document.getElementById("sidxx").value=msgx[2];
+  document.getElementById("websocket_text").value=msgx[3];
+  document.getElementById("mymsgg").value=msgx[3];
+  document.getElementById("myfontFacex").value=sssx[0];
+  document.getElementById("myfontSizex").value=sssx[1];
+  document.getElementById("myemotionx").value=sssx[2];
+  document.getElementById("myemotionxx").value=sssx[2];
+  document.getElementById("mycolorx").value=sssx[3];
+
+  var color   = document.getElementById("mycolorx").value;
+  var face    = document.getElementById("myfontFacex").value;
+  var size    = document.getElementById("myfontSizex").value;
+  var emotion = document.getElementById("myemotionx").value;
+  var room    = document.getElementById("roomx").value;
+
+  fae33.send(
+    '<TalkMsg msg="' + xmlEscape(document.getElementById("websocket_text").value) + '"' +
+    ' owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid=""' +
+    ' msrid="' + xmlEscape(room) + '"' +
+    ' w="0" color="' + color + '"' +
+    ' fontFace="' + xmlEscape(face) + '"' +
+    ' fontSize="' + size + '"' +
+    ' emotion="http://51.210.33.197:35555/avatar/default/upload/member/' + xmlEscape(emotion) + '"' +
+    ' b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !"' +
+    ' predefined="0" msqid="' + MYMSQID() + '"/>'
+  );
 }
 function sid_user_roomx(msg,sss){
 	var msgx = msg.split("|");
@@ -369,29 +389,81 @@ function rut_user(){
 
 }
 function websocket_msg_uid(){
-	if(document.getElementById("uid_uid").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" dest_uid="'+document.getElementById("user_uid").value+'" w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
-	document.getElementById("mytextarea7").value="";
-	}
-	if(document.getElementById("uid_3am").checked===true){
-	fae3x.send('<TalkMsg msg="'+document.getElementById("mytextarea7").value+'" owner_uid="Ahmad4515" owner_nick="Ahmad4515" msrid="'+document.getElementById("room_uidx").value+'" dest_uid="'+document.getElementById("user_uid").value+'" w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17" emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png" b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
-	document.getElementById("mytextarea7").value="";
-	}
+  if (!fae3x || fae3x.readyState !== 1) {
+    alert("\u063a\u064a\u0631 \u0645\u062a\u0635\u0644");
+    return;
+  }
+  var msgBox = document.getElementById("mytextarea7");
+  if (!msgBox) return;
+  var text = xmlEscape(msgBox.value);
+  var target = xmlEscape(document.getElementById("user_uid").value);
+
+  var chkUid = document.getElementById("uid_uid");
+  var chkRoom = document.getElementById("uid_3am");
+
+  if (chkUid && chkUid.checked === true) {
+    fae3x.send(
+      '<TalkMsg msg="' + text + '"' +
+      ' owner_uid="Ahmad4515" owner_nick="Ahmad4515"' +
+      ' dest_uid="' + target + '"' +
+      ' w="0" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17"' +
+      ' emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png"' +
+      ' b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !"' +
+      ' predefined="0" msqid="' + MYMSQID() + '"/>'
+    );
+    msgBox.value = "";
+  }
+  if (chkRoom && chkRoom.checked === true) {
+    var room = xmlEscape(document.getElementById("room_uidx").value);
+    fae3x.send(
+      '<TalkMsg msg="' + text + '"' +
+      ' owner_uid="Ahmad4515" owner_nick="Ahmad4515"' +
+      ' msrid="' + room + '"' +
+      ' dest_uid="' + target + '"' +
+      ' w="1" color="0x800000" fontFace="&quot;Courier New&quot;" fontSize="17"' +
+      ' emotion="http://51.210.33.197:35555/avatar/default/upload/member/img/common/drdchati-admin-lock-avatar.png"' +
+      ' b="1" p="1" a="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !"' +
+      ' predefined="0" msqid="' + MYMSQID() + '"/>'
+    );
+    msgBox.value = "";
+  }
+}
+
+function xmlEscape(s) {
+  return String(s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&apos;");
 }
 
 function talkmsg_websocket(){
-	if(document.getElementById("avatar_URL1").checked===true){
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
-	document.getElementById("websocket_text").value="";
-	}
-	
-	
-	
-	if(document.getElementById("avatar_URL2").checked===true){
-	fae33.send('<TalkMsg msg="'+document.getElementById("websocket_text").value+'" owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid="" w="0" color="'+document.getElementById("mycolorx").value+'" fontFace="'+document.getElementById("myfontFacex").value+'" msrid="'+document.getElementById("roomx").value+'" fontSize="'+document.getElementById("myfontSizex").value+'" emotion="'+document.getElementById("myemotionx").value+'" b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" msqid="'+MYMSQID()+'"/>');
-	document.getElementById("websocket_text").value="";
-	}
-	
+  if (!fae33 || fae33.readyState !== 1) {
+    alert("\u063a\u064a\u0631 \u0645\u062a\u0635\u0644 \u0628\u0627\u0644\u063a\u0631\u0641\u0629");
+    return;
+  }
+  var box = document.getElementById("websocket_text");
+  if (!box || box.value === "") return;
+
+  var color   = document.getElementById("mycolorx").value;
+  var face    = document.getElementById("myfontFacex").value;
+  var size    = document.getElementById("myfontSizex").value;
+  var emotion = document.getElementById("myemotionx").value;
+  var room    = document.getElementById("roomx").value;
+
+  fae33.send(
+    '<TalkMsg msg="' + xmlEscape(box.value) + '"' +
+    ' owner_uid="Ahmad1799" owner_nick="Ahmad1799" dest_uid=""' +
+    ' msrid="' + xmlEscape(room) + '"' +
+    ' w="0" color="' + color + '"' +
+    ' fontFace="' + xmlEscape(face) + '"' +
+    ' fontSize="' + size + '"' +
+    ' emotion="' + xmlEscape(emotion) + '"' +
+    ' b="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !"' +
+    ' predefined="0" msqid="' + MYMSQID() + '"/>'
+  );
+  box.value = "";
 }
 function quitroomx(){
     fae33.send('<QuitRoom msqid="'+MYMSQID()+'"/>');
