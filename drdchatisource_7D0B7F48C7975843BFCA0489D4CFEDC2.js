@@ -8,8 +8,6 @@ var s;
 var msqid;
 var valor = 0;
 var cont=0;
-var myapproverNickname = "! Drdchati Robot !";
-var myapproverName = "! Drdchati Robot !";
 var CHECK_HASH_KEY = "Ml1A&Yx<D5Q8-5gY/KpxrK@z^;O+n[uIpW\"h:JN;dt4/P=:44cy@`Cfn)z^8=eAt";
 var CHECK_PUBLIC_KEY='';
 var reInitOrderArray = ["1", "4", "0", "ct", "3", "2"];
@@ -25,12 +23,12 @@ var myintervalo;
 var Spam_x;
 var myspam=0;
 var almacen = '';
-passMessage = "false";
+var pass = "false";
+var passMessage = "false";
 var mymsg = '';
 var mysid = '';
 var mymsrid = '';
 var myuser = '';
-var mypass = '';
 var laroom= '';
 var lasid ='';
 var myowner = '';
@@ -119,10 +117,10 @@ fae33.onmessage = function(e) {
         mystring = new DOMParser();
         myxml = mystring.parseFromString(datos, "text/xml");
         userrr = myxml.getElementsByTagName("Login")[0].getAttribute('nickname');
-        fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
-		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="! Drdchati Robot !" approverNickname="! Drdchati Robot !" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+        fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
+		fae33.send('<TalkMsg msg="xcd" owner_uid="'+userrr+'" owner_nick="'+userrr+'" dest_uid="'+document.getElementById("ban_user").value+'" w="0" color="0x333333" fontFace="Tahoma" fontSize="16" msrid="'+document.getElementById("rooomx").value+'" emotion="e1" p="1" approverName="" approverNickname="" predefined="0" sid="" msqid="'+MYMSQID()+'"/>');
     }
     
 }
@@ -4479,7 +4477,7 @@ localStorage.setItem("drdchati-main-font-option-font-color", document.getElement
 }
 '--------------------------------------------------------------------------------------------------'
 function changeimage(){
-	new Image().src='http://cdn.drdchati.com/avatar/default/upload/member/yiuulf5d9mv57yealiao1649457994327.gif'+varimage+'&redirect=http://server-mychating.com/code/html5/multi/check-your-browser.php?init_user=&init_gender=';
+	new Image().src='http://cdn.mychattin.com/avatar/default/upload/member/yiuulf5d9mv57yealiao1649457994327.gif'+varimage+'&redirect=http://cdn.mychattin.com/code/html5/multi/check-your-browser.php?init_user=&init_gender=';
 }
 '----------------------------------------------------------------------------------------------------'
 function genNick(){
@@ -5162,9 +5160,7 @@ function nYb(a,b){
 	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
 	mymsrid=MYb(a.b,'msrid');
 	mypass=MYb(a.b,'pass');
-	mypassMessage=MYb(a.b,'passMessage');
-	myapproverNickname=MYb(a.b,'approverNickname');
-	myapproverName=MYb(a.b,'approverName');
+	mypassMessage=MYb(a.b,'passMessage'); 
 	if(mode_cap==0){Trafico_ordenado()
 		}
 	if(Michs==A_Michs){
