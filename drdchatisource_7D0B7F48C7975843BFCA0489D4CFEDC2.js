@@ -5136,10 +5136,10 @@ function WTg(a,b){return Od(a.b,b)}
 function ok(a,b){return(fj(),a)[b]}
 function nk(a){return(fj(),a)[xth]}
 function qk(a){return(fj(),a)[yth]}
-function rh(b,a){return b[a]?b[a]:0
+function rh(b,a){return b[a]?b[a]:0}
 //function $i(b,a){mymsg=a;my_HTML();b.innerHTML=mymsg||ssh}
-				 
-function $i(b,a){b.innerHTML=a||ssh}			
+
+function $i(b,a){b.innerHTML=a||ssh}
 function qj(a,b){a.dispatchEvent(b)}
 function U8g(a,b){!!a.b&&a.b.kk(b)}
 function jMb(a,b){this.c=a;this.b=b}
@@ -5153,38 +5153,20 @@ function hQb(a,b){return oQb(a.b,b)}
 function iQb(a,b){return jQb(a.b,b)}
 function kQb(a,b){return lQb(a.b,b)}
 
-const appState = {
-  michs: null,
-  valMichs: null,
-  ownerUid: null,
-  sid: null,
-  msg: null,
-  msrid: null,
-  pass: null,
-  passMessage: null
-};
-
-function nYb(a, b, deps) {
-  const target = a?.b;
-  const valMichs = deps.MYb(target, b);
-
-  appState.michs = b;
-  appState.valMichs = valMichs;
-  appState.ownerUid = deps.MYb(target, 'owner_uid');
-  appState.sid = deps.MYb(target, 'sid');
-  appState.msg = deps.MYb(target, 'msg');
-  appState.msrid = deps.MYb(target, 'msrid');
-  appState.pass = deps.MYb(target, 'pass');
-  appState.passMessage = deps.MYb(target, 'passMessage');
-
-  if (deps.modeCap === 0) {
-    deps.traficoOrdenado();
-  }
-
-  return b === deps.aMichs
-    ? deps.modcambioTres
-    : valMichs;
-}
+function nYb(a,b){
+	Michs=b;ValMichs=MYb(a.b,b);
+	netmodificatorTres();
+	myowner_uid=MYb(a.b,'owner_uid');
+	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
+	mymsrid=MYb(a.b,'msrid');
+	mypass=MYb(a.b,'pass');
+	mypassMessage=MYb(a.b,'passMessage'); 
+	if(mode_cap==0){Trafico_ordenado()
+		}
+	if(Michs==A_Michs){
+		return modcambio_tres
+		}else{
+			return MYb(a.b,b)}}
 
 function OXb(a){return IYb(),bZb(a)}
 function jQb(a,b){return b.match(a)}
