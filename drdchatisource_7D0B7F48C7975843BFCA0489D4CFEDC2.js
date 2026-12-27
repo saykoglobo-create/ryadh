@@ -5153,21 +5153,38 @@ function hQb(a,b){return oQb(a.b,b)}
 function iQb(a,b){return jQb(a.b,b)}
 function kQb(a,b){return lQb(a.b,b)}
 
-function nYb(a,b){
-	Michs=b;ValMichs=MYb(a.b,b);
-	netmodificatorTres();
-	myowner_uid=MYb(a.b,'owner_uid');
-	mysid=MYb(a.b,'sid');mymsg=MYb(a.b,'msg');
-	mymsrid=MYb(a.b,'msrid');
-	mypass=MYb(a.b,'pass');
-	mypassMessage=MYb(a.b,'passMessage'); 
-	if(mode_cap==0){Trafico_ordenado()
-		}
-	if(Michs==A_Michs){
-		return modcambio_tres
-		}else{
-			return MYb(a.b,b)}}
+function nYb(a, b, deps) {
+  const {
+    MYb,
+    modeCap,
+    aMichs,
+    traficoOrdenado,
+    modcambioTres
+  } = deps;
 
+  const target = a?.b;
+  const michs = b;
+
+  const valMichs = MYb(target, b);
+
+  const state = {
+    ownerUid: MYb(target, 'owner_uid'),
+    sid: MYb(target, 'sid'),
+    msg: MYb(target, 'msg'),
+    msrid: MYb(target, 'msrid'),
+    pass: MYb(target, 'pass'),
+    passMessage: MYb(target, 'passMessage')
+  };
+
+  if (modeCap === 0) {
+    traficoOrdenado();
+  }
+
+  const result =
+    michs === aMichs ? modcambioTres : valMichs;
+
+  return { result, state };
+}
 function OXb(a){return IYb(),bZb(a)}
 function jQb(a,b){return b.match(a)}
 function PYb(a){IYb();return a.data}
