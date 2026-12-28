@@ -44,7 +44,7 @@ onsnif=1;
 var Enter_Quitx = document.createElement("div");
 Enter_Quitx.setAttribute("id","message_type_option");
 Enter_Quitx.setAttribute("style","position:absolute;width:50%;height:50%;top:68%;left:1%;display:none;background-color:#f4f6f9;-webkit-border-radius:7px;z-index:1;");
-Enter_Quitx.innerHTML = "<input id='youtube' type='button' value='' onclick='youtube();' style=background:url(&quot;https://aymen.webcindario.com/avtr/martilo_nuevo.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;z-index:1 />   <textarea id='mytextarea' cols='40' rows='10' spellcheck='false' style='background-color:#000000;-webkit-border-radius:7px;border-width:1px;border-color:#31302F;color:#736C55;outline: 0 none;'>";
+Enter_Quitx.innerHTML = "<input id='youtube' type='button' value='' onclick='youtube();' style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/martilo_nuevo.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;z-index:1 />   <textarea id='mytextarea' cols='40' rows='10' spellcheck='false' style='background-color:#000000;-webkit-border-radius:7px;border-width:1px;border-color:#31302F;color:#736C55;outline: 0 none;'>";
 document.body.appendChild(Enter_Quitx);
 onsnif=1;
 
@@ -65,20 +65,20 @@ onsnif=1;
 		if(document.getElementById('drdchati-side-userlist-myavatar').style.display!=='none'){
 				if(document.getElementById('drdchati-mainchat-top-panel-twitter-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-twitter-btn').style='display:block';
-document.getElementById('drdchati-mainchat-top-panel-twitter-btn').innerHTML='<input type=button id=Settingsx onclick=Settings(); style=background:url(&quot;https://aymen.webcindario.com/avtr/cat3.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('drdchati-mainchat-top-panel-twitter-btn').innerHTML='<input type=button id=Settingsx onclick=Settings(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/cat3.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
             }
 		}
 
 		if(document.getElementById('drdchati-mainchat-top-panel-ios-btn').style.display=='none'){
 document.getElementById('drdchati-mainchat-top-panel-ios-btn').style='display:block';
-document.getElementById('drdchati-mainchat-top-panel-ios-btn').innerHTML='<input type=button id=sniffer onclick=muestra_captura(); style=background:url(&quot;https://aymen.webcindario.com/avtr/close.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;z-index:1 />';
+document.getElementById('drdchati-mainchat-top-panel-ios-btn').innerHTML='<input type=button id=sniffer onclick=muestra_captura(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/close.png&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%;z-index:1 />';
 			}
 					}
 		if(document.getElementById('drdchati-input-avatar-img')!=null){
 		if(document.getElementById('drdchati-input-avatar-img').style.display!=='none'){
 				if(document.getElementById('drdchati-main-toolbar-message-type-option').style.display=='none'){
 document.getElementById('drdchati-main-toolbar-message-type-option').style='display:block';
-document.getElementById('drdchati-main-toolbar-message-type-option').innerHTML='<input type=button id=Settingsx onclick=messagex_type_option(); style=background:url(&quot;https://aymen.webcindario.com/avtr/espada3.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
+document.getElementById('drdchati-main-toolbar-message-type-option').innerHTML='<input type=button id=Settingsx onclick=messagex_type_option(); style=background:url(&quot;https://saykoglobo-create.github.io/ryadh/xplor/espada3.gif&quot;)&#32;left&#32;center&#32;no-repeat;width:35px;height:35px;border-width:1px;-webkit-border-radius:5px;background-position:50%&#32;50%; />';
             }
 		}
 					}
